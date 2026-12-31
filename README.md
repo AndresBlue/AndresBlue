@@ -85,8 +85,8 @@ I finished my degree in electrical engineering at the **Universidad de Chile** i
 - A **co-op horror game** for up to 5 players, made in Godot. I'm now porting it to Unreal Engine.
 - An **online card game** for Windows and Android, made in Unity, with its own rules engine and more than 2,300 cards.
 - A **simulation of an invented planet**, made in Rust and TypeScript, with climate, species and about 7,000 years of human history.
-- A **voice assistant** for Windows that runs locally.
-- A **server with my own apps**, including the one I use to move files between my phone and my computer.
+- A **voice assistant** for Windows that runs locally, built with Tauri, Rust and React. The voice pipeline runs in Python: openWakeWord for activation, Whisper for speech recognition, Qwen3 on llama.cpp for responses and tool calls, and Piper for speech synthesis.
+- A **self-hosted server** for personal web apps, built with FastAPI and SQLite behind a Caddy reverse proxy. It includes a file sync app for phone and PC: a PWA with live updates over Server-Sent Events, a Windows tray agent, and AES-GCM encryption at rest.
 
 ---
 
