@@ -3,7 +3,7 @@
 # Felipe Poblete
 
 **Hola mundo**<br>
-*Machine Learning and AI Engineer · Electrical&nbsp;Engineer (Universidad&nbsp;de&nbsp;Chile)*
+*Machine Learning and AI Engineer · Electrical&nbsp;Civil&nbsp;Engineer (Universidad&nbsp;de&nbsp;Chile)*
 
 [![Email: f.poblete@proton.me](badges/email.svg)](mailto:f.poblete@proton.me)
 [![LinkedIn: pobletee](badges/linkedin.svg)](https://www.linkedin.com/in/pobletee/)
