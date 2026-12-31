@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="56" height="23" viewBox="0 0 56 23">
+  <style>
+    .pill { fill: #e6eaef }
+    text { fill: #1f2328; font: 12px -apple-system, BlinkMacSystemFont, "Segoe UI", "Noto Sans", Helvetica, Arial, sans-serif }
+    @media (prefers-color-scheme: dark) {
+      .pill { fill: #262c36 }
+      text { fill: #f0f6fc }
+    }
+  </style>
+  <rect class="pill" y="3" width="50" height="20" rx="10"/>
+  <text x="9" y="17" textLength="32">Fabric</text>
+</svg>
