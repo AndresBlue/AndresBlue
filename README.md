@@ -1,6 +1,6 @@
 <div align="center">
   
-**Hola mundo**<br>
+*Hola mundo*<br>
 *Machine Learning and AI Engineer · Electrical&nbsp;Civil&nbsp;Engineer (Universidad&nbsp;de&nbsp;Chile)*
 
 [![Email: f.poblete@proton.me](badges/email.svg)](mailto:f.poblete@proton.me)
