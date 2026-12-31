@@ -1,4 +1,4 @@
-# Hola, soy Felipe 👋
+# Hola mundo
 
 Soy ingeniero civil eléctrico de la Universidad de Chile y trabajo con inteligencia artificial. En mi tiempo libre hago juegos, mods de Minecraft y utilidades para Windows.
 
@@ -8,7 +8,7 @@ Mi memoria de título estudió cómo anticipar inestabilidades en minas a rajo a
 
 | Proyecto | Qué es | Hecho con |
 | --- | --- | --- |
-| [cursorblur](https://github.com/AndresBlue/cursorblur) | Desenfoque de movimiento para el cursor de Windows. Se apaga solo en los juegos. | C, Direct3D 11 |
+| [cursorblur](https://github.com/AndresBlue/cursorblur) | Desenfoque de movimiento para el cursor de Windows. Con desactivación dinámicas al entrar en juegos. | C, Direct3D 11 |
 | [RPS-13](https://github.com/AndresBlue/rps13-adaptive-agent) | Una IA que juega cachipún a 13 puntos y aprende tus patrones. Si juegas al azar de verdad, gana cerca de la mitad de las veces. | Python, PyTorch |
 | [Chessy](https://github.com/AndresBlue/chessy2k) | Asistente de ajedrez para aprender. Lee el tablero desde la pantalla y sugiere una jugada, sin depender de la nube. | Python, PyTorch, Qt |
 | [TriStorage](https://github.com/AndresBlue/tristorage) | Mod de almacenamiento en red para Minecraft, de la 1.16.5 a la 1.21.11. | Java, Fabric, NeoForge |
