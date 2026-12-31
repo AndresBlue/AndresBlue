@@ -27,13 +27,19 @@ I finished my degree in electrical engineering at the **Universidad de Chile** i
     <th align="left" width="27%"><a href="https://github.com/AndresBlue/cursorblur">cursorblur<br>
       <img alt="C, " src="badges/c.svg"><img alt="Direct3D 11" src="badges/direct3d-11.svg"></a></th>
     <td width="700">Motion blur for the Windows cursor.<br>
-      It switches itself off when you enter a game. One C file, no dependencies.</td>
+      It switches itself off when you enter a game. One C file, no dependencies. <a href="https://github.com/AndresBlue/cursorblur/releases/latest">Download</a></td>
   </tr>
   <tr valign="top">
     <th align="left"><a href="https://github.com/AndresBlue/MultiBar">MultiBar<br>
       <img alt="C#, " src="badges/csharp.svg"><img alt=".NET" src="badges/dotnet.svg"></a></th>
     <td>A real taskbar for each secondary monitor on Windows 11.<br>
-      Each one has its own pinned apps, windows and tray.</td>
+      Each one has its own pinned apps, windows and tray. <a href="https://github.com/AndresBlue/MultiBar/releases/latest">Download</a></td>
+  </tr>
+  <tr valign="top">
+    <th align="left"><a href="https://github.com/AndresBlue/Whitebox">Whitebox<br>
+      <img alt="C#, " src="badges/csharp.svg"><img alt=".NET" src="badges/dotnet.svg"></a></th>
+    <td>Tells you what just took the focus on your PC, or which window flashed, and who started it.<br>
+      An early prototype. <a href="https://github.com/AndresBlue/Whitebox/releases">Download</a></td>
   </tr>
   <tr valign="top">
     <th align="left"><a href="https://github.com/AndresBlue/rps13-adaptive-agent">RPS-13<br>
